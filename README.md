@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there,  I am an BINUS undergraduate student that eager to start my journey in gaining experience to develop my skills and expand my network. 👋
 
 <!--
 **vcdarren/vcdarren** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
